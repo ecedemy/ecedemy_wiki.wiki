@@ -1,1 +1,2 @@
 ## Welcome to the ECEdemy Wiki!
+https://github.com/ecedemy/ecedemy_wiki/wiki/Lessons-Learned[Lessons learned]
