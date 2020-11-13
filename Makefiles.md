@@ -5,7 +5,7 @@ The **module** package allows users to access non-standard tools or alternate ve
 <pre> module avail               -- Lists available packages  </pre> 
 <pre> module spider              -- Lists available packages in a different format   </pre> 
 <pre> module help [modulefile]   -- Provides description of specified module   </pre> 
-<pre> module show [modulefile]   -- Displays info about specified module, including environment changes, dependencies, software version and path </pre> 
+<pre> module show [modulefile]   -- Displays info about specified module (environment changes, dependencies, SW version and path </pre> 
 <pre> module load [modulefile]   -- Loads module or specifies which dependencies have not been loaded   </pre> 
 <pre> module unload [modulefile] -- Unloads specified module from environment   </pre> 
 <pre> module purge               -- Unloads all loaded modules   </pre> 
