@@ -13,11 +13,15 @@ Each GEM controller provides management data input/output (*MDIO*) interfaces fo
 
 Data is transmitted and received via de GEM TXFIFO and RXFIFO, respectively. There are two ways to access the FIFOs:
 # GEM DMA engine as a master on the PS AXI interconnect (PLD)
-
-***
-Ethernet frames are normally stored in memory via the DMA unit or to the FIFO complete with FCS.
 # Slave interface in the PL via the external FIFO interface
 
 ***
 *MDIO Interface:*
 The management data input/output (MDIO) interface is for physical layer management. The MDIO is a single bi-directional 3-state signal going between the GEM and one or more PHYs. The GEM signals _mdio_in_, _mdio_out_, and _mdio_en_ are provided to control a chip-level 3-state buffer
+
+***
+Ethernet frames are normally stored in memory via the DMA unit or to the FIFO complete with FCS.
+
+***
+**MAC Filtering:**
+The MAC filter determines which frames should be written to the AXI interface FIFO and onto the DMA controller. Whether a frame is passed depends on what is enabled in the network configuration register, the state of the I/O matching signals, the contents of the specific address, type, and hash registers and the frame's destination address and type field
