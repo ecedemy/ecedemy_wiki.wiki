@@ -1,3 +1,5 @@
+*PCS* = Physical Coding Sublayer
+*PMA* = Physical Medium Attachment
 *AXI* = Advanced eXtensible Interface
 *GEM* = Gigabit Ethernet MAC
 *RGMII* = Reduced Gigabit Media Independent Interface
@@ -7,4 +9,8 @@
 
 *Processing System* (PS) is equipped with 4 Gb Ethernet controllers. Each controller can be configured independently and uses a reduced gigabit media independent interface (*RGMII*). Access to the *Programmable Logic* (PL) is through the EMIO which provides the gigabit media independent interface (*GMII*). GEM supports the serial gigabit media-independent interface (*SGMII*) at 1000 Gb/s using the PS-GTR interface.
 DMA connects to the memory through via AXI interconnect and is attached to the controller's FIFO interface of the MAC to provide scatter-gather capability for packet data storage in an embedded processing system.
-Each GEM controller provides management data input/output (*MDIO*) interfaces for PHY management.
+Each GEM controller provides management data input/output (*MDIO*) interfaces for physical layer (*PHY*) management.
+
+Data is transmitted and received via de GEM TXFIFO and RXFIFO, respectively. There are two ways to access the FIFOs:
+# GEM DMA engine as a master on the PS AXI interconnect (PLD)
+# Slave interface in the PL via the external FIFO interface
