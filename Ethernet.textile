@@ -14,3 +14,6 @@ Each GEM controller provides management data input/output (*MDIO*) interfaces fo
 Data is transmitted and received via de GEM TXFIFO and RXFIFO, respectively. There are two ways to access the FIFOs:
 # GEM DMA engine as a master on the PS AXI interconnect (PLD)
 # Slave interface in the PL via the external FIFO interface
+***
+*MDIO Interface:*
+The management data input/output (MDIO) interface is for physical layer management. The MDIO is a single bi-directional 3-state signal going between the GEM and one or more PHYs. The GEM signals _mdio_in_, _mdio_out_, and _mdio_en_ are provided to control a chip-level 3-state buffer
