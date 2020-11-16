@@ -13,6 +13,9 @@ Each GEM controller provides management data input/output (*MDIO*) interfaces fo
 
 Data is transmitted and received via de GEM TXFIFO and RXFIFO, respectively. There are two ways to access the FIFOs:
 # GEM DMA engine as a master on the PS AXI interconnect (PLD)
+
+***
+Ethernet frames are normally stored in memory via the DMA unit or to the FIFO complete with FCS.
 # Slave interface in the PL via the external FIFO interface
 
 ***
