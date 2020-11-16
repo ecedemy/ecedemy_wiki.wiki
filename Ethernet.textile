@@ -25,3 +25,5 @@ Ethernet frames are normally stored in memory via the DMA unit or to the FIFO co
 ***
 **MAC Filtering:**
 The MAC filter determines which frames should be written to the AXI interface FIFO and onto the DMA controller. Whether a frame is passed depends on what is enabled in the network configuration register, the state of the I/O matching signals, the contents of the specific address, type, and hash registers and the frame's destination address and type field
+Ethernet frames are transmitter a byte at a time, LSB first. The first six bytes (48 bits) of an Ethernet frame make up the destination address. The first bit of the destination address, which is the LSB of the first byte of the frame, is the group or individual bit. This is 1 for multicast addresses and 0 for unicast. 
+Frames can be filtered using the type ID field for matching. Four type ID registers exist in the register address space and each can be enabled for matching by writing a 1 to the MSB (bit 31) of the respective register. 
