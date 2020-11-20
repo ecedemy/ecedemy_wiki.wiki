@@ -7,6 +7,7 @@
 *GMII* = Gigabit Media Independent Interface
 *SGMII* = Serial Gigabit Media-Independent Interface 
 *SFP*   = Small-form Factor Pluggable
+*MMCM*   = Mixed Mode Clock Manager
 
 *Processing System* (PS) is equipped with 4 Gb Ethernet controllers. Each controller can be configured independently and uses a reduced gigabit media independent interface (*RGMII*). Access to the *Programmable Logic* (PL) is through the EMIO which provides the gigabit media independent interface (*GMII*). GEM supports the serial gigabit media-independent interface (*SGMII*) at 1000 Gb/s using the PS-GTR interface.
 DMA connects to the memory through via AXI interconnect and is attached to the controller's FIFO interface of the MAC to provide scatter-gather capability for packet data storage in an embedded processing system.
